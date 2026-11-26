@@ -3,17 +3,7 @@ This project demonstrates the design and implementation of a multi-LAN network i
 
 <h1 align="center">🌐 Cisco 2911 Multi-LAN Network Infrastructure</h1>
 
-<p align="center">
-  <b>SOHO Network Design | Multi-LAN Connectivity | Centralized Switching</b>
-</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Cisco%20Packet%20Tracer-blue?style=for-the-badge" alt="Cisco Packet Tracer">
-  <img src="https://img.shields.io/badge/Router-Cisco%202911-green?style=for-the-badge" alt="Cisco 2911">
-  <img src="https://img.shields.io/badge/Project-Completed-success?style=for-the-badge" alt="Completed">
-</p>
-
-<hr>
 
 <h2>📌 Project Overview</h2>
 
