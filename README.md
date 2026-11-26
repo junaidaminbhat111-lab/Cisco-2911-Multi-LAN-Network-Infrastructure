@@ -1,187 +1,299 @@
 # Cisco-2911-Multi-LAN-Network-Infrastructure
 This project demonstrates the design and implementation of a multi-LAN network infrastructure using Cisco Packet Tracer and a Cisco 2911 router.
-The network connects three separate IP networks through a central router. It includes multiple access switches, a distribution switch, six client computers and two dedicated servers.
 
-The project demonstrates practical networking concepts including IP addressing, switching, routing, LAN segmentation, server connectivity and network troubleshooting.
-
-# Network Architecture
-
-Component
-
-Quantity
-
-Cisco 2911 Router  1
-
-Distribution Switch  1
-
-Access Switches  3
-
-Client PCs  6
-
-Servers  2
-
-Separate IP Networks  3
-
-# IP Addressing Scheme
-
-# LAN 1 – Client Network
-
-Network: 192.168.1.0/24
-
-# Device                       # IP Address
- __________________________________________                         
- Router Gateway                192.168.1.1
-
- PC1                           192.168.1.10
-
- PC0                           192.168.1.11
-
- PC3                           192.168.1.12
-
- PC2                           192.168.1.13
-
- PC5                           192.168.1.14
-
- PC4                           192.168.1.15
-
-
-
-LAN 2 – Server Network
-
-Network: 192.168.2.0/24
-
-Device
-
-IP Address
-
-Router Gateway
-
-192.168.2.2
-
-Server1
-
-192.168.2.1
-
-LAN 3 – Server Network
-
-Network: 10.0.0.0/24
-
-Device
-
-IP Address
-
-Router Gateway
-
-10.0.0.2
-
-Server0
-
-10.0.0.1
-
-Network Topology
-
-The network follows a hierarchical switching design:
-
-Client PCs connect to three access switches.
-
-Access switches connect to a central distribution switch.
-
-The distribution switch connects to the Cisco 2911 router.
-
-The router connects to three separate IP networks.
-
-Two dedicated servers are connected to their respective networks.
-
-Router Configuration
-
-The Cisco 2911 router provides Layer 3 connectivity between the three networks using separate router interfaces.
-
-The router interfaces are configured with the following IP addresses:
-
-192.168.1.1
-
-192.168.2.2
-
-10.0.0.2
-
-Default Gateway Configuration
-
-Network
-
-Default Gateway
-
-192.168.1.0/24
-
-192.168.1.1
-
-192.168.2.0/24
-
-192.168.2.2
-
-10.0.0.0/24
-
-10.0.0.2
-
-Connectivity Testing
-
-Network connectivity is verified using the ICMP ping command.
-
-Example commands:
-
+<h1 align="center">🌐 Cisco 2911 Multi-LAN Network Infrastructure</h1>
+
+<p align="center">
+  <b>SOHO Network Design | Multi-LAN Connectivity | Centralized Switching</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Cisco%20Packet%20Tracer-blue?style=for-the-badge" alt="Cisco Packet Tracer">
+  <img src="https://img.shields.io/badge/Router-Cisco%202911-green?style=for-the-badge" alt="Cisco 2911">
+  <img src="https://img.shields.io/badge/Project-Completed-success?style=for-the-badge" alt="Completed">
+</p>
+
+<hr>
+
+<h2>📌 Project Overview</h2>
+
+<p>
+This project demonstrates the design and implementation of a
+<b>Multi-LAN Network Infrastructure</b> using Cisco Packet Tracer
+and a Cisco 2911 router.
+</p>
+
+<p>
+The network is designed with three access switches connected to a
+central distribution switch. It includes six client PCs and two
+dedicated servers connected across three separate IP networks.
+The Cisco 2911 router provides connectivity between the network
+segments.
+</p>
+
+<p>
+The project demonstrates practical networking concepts such as
+IPv4 addressing, switching, routing, network segmentation,
+server connectivity and network troubleshooting.
+</p>
+
+<hr>
+
+<h2>🖥️ Network Topology</h2>
+
+<p align="center">
+  <img src="topology/Multi-LAN-Network-Topology.png"
+       alt="Cisco 2911 Multi-LAN Network Topology"
+       width="100%">
+</p>
+
+<p align="center">
+  <i>Multi-LAN network topology created using Cisco Packet Tracer.</i>
+</p>
+
+<hr>
+
+<h2>🏗️ Network Architecture</h2>
+
+<table>
+  <tr>
+    <th>Network Component</th>
+    <th>Quantity</th>
+  </tr>
+  <tr>
+    <td>Cisco 2911 Router</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Distribution Switch</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Access Switches</td>
+    <td>3</td>
+  </tr>
+  <tr>
+    <td>Client PCs</td>
+    <td>6</td>
+  </tr>
+  <tr>
+    <td>Servers</td>
+    <td>2</td>
+  </tr>
+  <tr>
+    <td>Separate IP Networks</td>
+    <td>3</td>
+  </tr>
+</table>
+
+<h3>Network Design</h3>
+
+<ul>
+  <li><b>Access Layer:</b> Three access switches connect six client PCs.</li>
+  <li><b>Distribution Layer:</b> A central distribution switch interconnects the access switches.</li>
+  <li><b>Routing Layer:</b> A Cisco 2911 router connects the separate IP networks.</li>
+  <li><b>Server Networks:</b> Two dedicated servers are connected to separate networks.</li>
+</ul>
+
+<hr>
+
+<h2>📡 IP Addressing Scheme</h2>
+
+<h3>LAN 1 – Client Network</h3>
+
+<p><b>Network:</b> 192.168.1.0/24</p>
+
+<table>
+  <tr>
+    <th>Device</th>
+    <th>IP Address</th>
+  </tr>
+  <tr>
+    <td>Router Gateway</td>
+    <td>192.168.1.1</td>
+  </tr>
+  <tr>
+    <td>PC1</td>
+    <td>192.168.1.10</td>
+  </tr>
+  <tr>
+    <td>PC0</td>
+    <td>192.168.1.11</td>
+  </tr>
+  <tr>
+    <td>PC3</td>
+    <td>192.168.1.12</td>
+  </tr>
+  <tr>
+    <td>PC2</td>
+    <td>192.168.1.13</td>
+  </tr>
+  <tr>
+    <td>PC5</td>
+    <td>192.168.1.14</td>
+  </tr>
+  <tr>
+    <td>PC4</td>
+    <td>192.168.1.15</td>
+  </tr>
+</table>
+
+<h3>LAN 2 – Server Network</h3>
+
+<p><b>Network:</b> 192.168.2.0/24</p>
+
+<table>
+  <tr>
+    <th>Device</th>
+    <th>IP Address</th>
+  </tr>
+  <tr>
+    <td>Router Gateway</td>
+    <td>192.168.2.2</td>
+  </tr>
+  <tr>
+    <td>Server1</td>
+    <td>192.168.2.1</td>
+  </tr>
+</table>
+
+<h3>LAN 3 – Server Network</h3>
+
+<p><b>Network:</b> 10.0.0.0/24</p>
+
+<table>
+  <tr>
+    <th>Device</th>
+    <th>IP Address</th>
+  </tr>
+  <tr>
+    <td>Router Gateway</td>
+    <td>10.0.0.2</td>
+  </tr>
+  <tr>
+    <td>Server0</td>
+    <td>10.0.0.1</td>
+  </tr>
+</table>
+
+<hr>
+
+<h2>⚙️ Technologies and Tools</h2>
+
+<ul>
+  <li>Cisco Packet Tracer</li>
+  <li>Cisco 2911 Router</li>
+  <li>Ethernet Switches</li>
+  <li>IPv4 Addressing</li>
+  <li>LAN Networking</li>
+  <li>Network Routing</li>
+  <li>Network Troubleshooting</li>
+  <li>ICMP / Ping</li>
+</ul>
+
+<hr>
+
+<h2>🎯 Project Objectives</h2>
+
+<ul>
+  <li>Design and implement a multi-LAN network topology.</li>
+  <li>Configure a Cisco 2911 router.</li>
+  <li>Connect multiple access switches through a distribution switch.</li>
+  <li>Configure separate IPv4 networks.</li>
+  <li>Connect client computers and dedicated servers.</li>
+  <li>Understand routing between separate networks.</li>
+  <li>Perform connectivity testing and network troubleshooting.</li>
+</ul>
+
+<hr>
+
+<h2>🧪 Network Connectivity Testing</h2>
+
+<p>
+Network connectivity can be tested using the
+<b>ping</b> command.
+</p>
+
+<h3>Example Commands</h3>
+
+<pre>
 ping 192.168.1.1
 ping 192.168.2.1
 ping 10.0.0.1
+</pre>
 
-Successful ping responses confirm connectivity to the tested devices.
+<p>
+These tests help verify connectivity to the router and the servers.
+Actual test results should be documented based on the simulation.
+</p>
 
-Technologies Used
+<hr>
 
-Cisco Packet Tracer
+<h2>📂 Repository Structure</h2>
 
-Cisco 2911 Router
+<pre>
+Cisco-2911-Multi-LAN-Network/
+│
+├── README.md
+│
+├── topology/
+│   └── Multi-LAN-Network-Topology.png
+│
+├── packet-tracer/
+│   └── Cisco-2911-Multi-LAN.pkt
+│
+└── documentation/
+    └── Cisco_2911_Multi_LAN_Network_Project.pdf
+</pre>
 
-Ethernet Switching
+<hr>
 
-IPv4 Addressing
+<h2>📈 Skills Demonstrated</h2>
 
-Multi-LAN Architecture
+<ul>
+  <li>Network Topology Design</li>
+  <li>Cisco Router Configuration</li>
+  <li>IPv4 Addressing and Subnetting</li>
+  <li>Access and Distribution Switching</li>
+  <li>Multi-LAN Architecture</li>
+  <li>Server Connectivity</li>
+  <li>Basic Network Troubleshooting</li>
+  <li>Cisco Packet Tracer Simulation</li>
+</ul>
 
-Network Routing
+<hr>
 
-Server Connectivity
+<h2>🚀 Project Status</h2>
 
-ICMP / Ping Testing
+<p>
+  <img src="https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge">
+</p>
 
-Project Objectives
+<p>
+The network topology has been designed and implemented
+in Cisco Packet Tracer.
+</p>
 
-Design a multi-LAN network infrastructure.
+<hr>
 
-Configure a Cisco 2911 router.
+<h2>👨‍💻 Author</h2>
 
-Connect multiple access switches through a distribution switch.
+<h3>Junaid Amin Bhat</h3>
 
-Configure separate IP networks.
-
-Establish communication between network segments.
-
-Connect dedicated servers to separate LANs.
-
-Perform network connectivity testing and troubleshooting.
-
-Project Status
-
-Completed
-
-Author
-
-Junaid Amin Bhat
-
+<p>
 IT Support | Networking | System Troubleshooting
+</p>
 
-Tools
+<hr>
 
-Cisco Packet Tracer
+<h2>📚 Disclaimer</h2>
 
-Disclaimer
+<p>
+This project is developed for educational purposes and
+practical networking experience using Cisco Packet Tracer.
+</p>
 
-This project is developed for educational purposes and practical networking experience.
+<p align="center">
+  <b>⭐ If you find this project useful, consider starring the repository.</b>
+</p>
+
