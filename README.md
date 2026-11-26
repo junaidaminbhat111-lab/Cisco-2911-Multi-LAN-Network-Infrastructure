@@ -231,20 +231,6 @@ Actual test results should be documented based on the simulation.
 
 <h2>📂 Repository Structure</h2>
 
-<pre>
-Cisco-2911-Multi-LAN-Network/
-│
-├── README.md
-│
-├── topology/
-│   └── Multi-LAN-Network-Topology.png
-│
-├── packet-tracer/
-│   └── Cisco-2911-Multi-LAN.pkt
-│
-└── documentation/
-    └── Cisco_2911_Multi_LAN_Network_Project.pdf
-</pre>
 
 <hr>
 
