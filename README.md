@@ -10,33 +10,21 @@ Component
 
 Quantity
 
-Cisco 2911 Router
+Cisco 2911 Router  1
 
-1
+Distribution Switch  1
 
-Distribution Switch
+Access Switches  3
 
-1
+Client PCs  6
 
-Access Switches
+Servers  2
 
-3
-
-Client PCs
-
-6
-
-Servers
-
-2
-
-Separate IP Networks
-
-3
+Separate IP Networks  3
 
 IP Addressing Scheme
 
-LAN 1 – Client Network
+# LAN 1 – Client Network
 
 Network: 192.168.1.0/24
 
