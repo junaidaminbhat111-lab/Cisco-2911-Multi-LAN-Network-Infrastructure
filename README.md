@@ -4,7 +4,7 @@ The network connects three separate IP networks through a central router. It inc
 
 The project demonstrates practical networking concepts including IP addressing, switching, routing, LAN segmentation, server connectivity and network troubleshooting.
 
-Network Architecture
+# Network Architecture
 
 Component
 
@@ -22,43 +22,29 @@ Servers  2
 
 Separate IP Networks  3
 
-IP Addressing Scheme
+# IP Addressing Scheme
 
 # LAN 1 – Client Network
 
 Network: 192.168.1.0/24
 
-Device
+# Device                       # IP Address
+ __________________________________________                         
+ Router Gateway                192.168.1.1
 
-IP Address
+ PC1                           192.168.1.10
 
-Router Gateway
+ PC0                           192.168.1.11
 
-192.168.1.1
+ PC3                           192.168.1.12
 
-PC1
+ PC2                           192.168.1.13
 
-192.168.1.10
+ PC5                           192.168.1.14
 
-PC0
+ PC4                           192.168.1.15
 
-192.168.1.11
 
-PC3
-
-192.168.1.12
-
-PC2
-
-192.168.1.13
-
-PC5
-
-192.168.1.14
-
-PC4
-
-192.168.1.15
 
 LAN 2 – Server Network
 
